@@ -74,7 +74,7 @@ MS Business Analytics student and Business professional with experience in busin
         business recommendations.
       </p>
       <p>
-        <a href="YOUR-PROJECT-REPOSITORY-LINK">
+        <a href="https://github.com/stephanie-peacock/insurance-market-strategy-analysis">
           <strong>View Project →</strong>
         </a>
       </p>
