@@ -107,7 +107,7 @@ MS Business Analytics student and Business professional with experience in busin
         and news sentiment.
       </p>
       <p>
-        <a href="https://github.com/stephanie-peacock/healthcare-market-intelligence">
+        <a href="https://github.com/stephanie-peacock/Healthcare-Market-Intelligence">
           <strong>View Project →</strong>
         </a>
       </p>
